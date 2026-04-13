@@ -2,7 +2,7 @@
   exports({ to: app.configPath('grammy.ts') })
 }}}
 import env from '#start/env'
-import { defineConfig } from "@mixxtor/adonisjs-grammy";
+import { defineConfig } from "@ordius/adonisjs-grammy";
 
 const grammyConfig = defineConfig({
   apiToken: env.get('TELEGRAM_BOT_TOKEN'),

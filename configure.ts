@@ -1,5 +1,5 @@
 /**
- * @mixxtor/adonisjs-grammy
+ * @ordius/adonisjs-grammy
  *
  * (c) Mixxtor
  *
@@ -22,7 +22,7 @@ export async function configure(command: Configure) {
    * Add provider and preload
    */
   await codemods.updateRcFile((rcFile: any) => {
-    rcFile.addProvider('@mixxtor/adonisjs-grammy/grammy_provider').addPreloadFile('#start/grammy')
+    rcFile.addProvider('@ordius/adonisjs-grammy/grammy_provider').addPreloadFile('#start/grammy')
   })
 
   /**

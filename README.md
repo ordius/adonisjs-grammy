@@ -1,15 +1,15 @@
-![@mixxtor/adonisjs-grammy](https://socialify.git.ci/mixxtor/adonisjs-grammy/image?description=1&descriptionEditable=Grammy%20Web%20Framework%20Adapter%20for%20AdonisJS.&font=Jost&forks=1&issues=1&logo=https%3A%2F%2Ftelegram.org%2Fimg%2Ft_logo.svg&name=1&owner=1&pattern=Charlie%20Brown&pulls=1&stargazers=1&theme=Auto)
+![@ordius/adonisjs-grammy](https://socialify.git.ci/ordius/adonisjs-grammy/image?description=1&descriptionEditable=Grammy%20Web%20Framework%20Adapter%20for%20AdonisJS.&font=Jost&forks=1&issues=1&logo=https%3A%2F%2Ftelegram.org%2Fimg%2Ft_logo.svg&name=1&owner=1&pattern=Charlie%20Brown&pulls=1&stargazers=1&theme=Auto)
 
 # Introduction
 
-`@mixxtor/adonisjs-grammy` is based on [sooluh/adonisjs-grammy](https://github.com/sooluh/adonisjs-grammy). This package makes it easy for you to integrate AdonisJS with the Telegram Bot Framework -[Grammy](https://grammy.dev)-, allowing you to implement Webhooks instead of using Long Polling.
+`@ordius/adonisjs-grammy` is based on [sooluh/adonisjs-grammy](https://github.com/sooluh/adonisjs-grammy). This package makes it easy for you to integrate AdonisJS with the Telegram Bot Framework -[Grammy](https://grammy.dev)-, allowing you to implement Webhooks instead of using Long Polling.
 [Learn more here](https://grammy.dev/guide/deployment-types#how-to-use-webhooks) and find out that
 Grammy doesn't support AdonisJS.
 
 # Installation
 
 ```bash
-node ace add @mixxtor/adonisjs-grammy
+node ace add @ordius/adonisjs-grammy
 ```
 
 ## Next steps?
@@ -32,7 +32,7 @@ Open `start/grammy.ts` and do whatever you want, as documented in the official
 ## Example
 
 ```ts
-import grammy from '@mixxtor/adonisjs-grammy/services/main'
+import grammy from '@ordius/adonisjs-grammy/services/main'
 
 // handle the /start command
 grammy.command('start', (ctx) => ctx.reply('Welcome! Up and running.'))
@@ -73,7 +73,7 @@ Example configuration:
 
 ```typescript
 import env from '#start/env'
-import { defineConfig } from '@mixxtor/adonisjs-grammy'
+import { defineConfig } from '@ordius/adonisjs-grammy'
 
 const grammyConfig = defineConfig({
   apiToken: env.get('TELEGRAM_BOT_TOKEN'),

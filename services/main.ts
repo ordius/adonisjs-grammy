@@ -1,5 +1,5 @@
 /**
- * @mixxtor/adonisjs-grammy
+ * @ordius/adonisjs-grammy
  *
  * (c) Mixxtor
  *

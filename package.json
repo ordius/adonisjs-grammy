@@ -1,5 +1,5 @@
 {
-  "name": "@mixxtor/adonisjs-grammy",
+  "name": "@ordius/adonisjs-grammy",
   "description": "Integration between AdonisJS with the Telegram Bot API using Grammy framework",
   "version": "1.0.1",
   "engines": {
@@ -77,13 +77,13 @@
     "email": "mixxtor@gmail.com"
   },
   "license": "MIT",
-  "homepage": "https://github.com/mixxtor/adonisjs-grammy#readme",
+  "homepage": "https://github.com/ordius/adonisjs-grammy#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mixxtor/adonisjs-grammy.git"
+    "url": "git+https://github.com/ordius/adonisjs-grammy.git"
   },
   "bugs": {
-    "url": "https://github.com/mixxtor/adonisjs-grammy/issues"
+    "url": "https://github.com/ordius/adonisjs-grammy/issues"
   },
   "keywords": [
     "adonisjs",
@@ -146,9 +146,9 @@
     ]
   },
   "adonisjs": {
-    "types": "@mixxtor/adonisjs-grammy",
+    "types": "@ordius/adonisjs-grammy",
     "providers": [
-      "@mixxtor/adonisjs-grammy/provider"
+      "@ordius/adonisjs-grammy/provider"
     ]
   }
 }
