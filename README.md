@@ -2,8 +2,7 @@
 
 # Introduction
 
-`@mixxtor/adonisjs-grammy` is based on [sooluh/adonisjs-grammy](https://github.com/sooluh/adonisjs-grammy). This package makes it easy for you to integrate AdonisJS with the Telegram Bot Framework
--[Grammy](https://grammy.dev)-, allowing you to implement Webhooks instead of using Long Polling.
+`@mixxtor/adonisjs-grammy` is based on [sooluh/adonisjs-grammy](https://github.com/sooluh/adonisjs-grammy). This package makes it easy for you to integrate AdonisJS with the Telegram Bot Framework -[Grammy](https://grammy.dev)-, allowing you to implement Webhooks instead of using Long Polling.
 [Learn more here](https://grammy.dev/guide/deployment-types#how-to-use-webhooks) and find out that
 Grammy doesn't support AdonisJS.
 
@@ -48,27 +47,27 @@ The configuration file is located at `config/grammy.ts`. Here are the available 
 
 ## Environment Variables
 
-| Variable | Type | Required | Description |
-|----------|------|----------|-------------|
-| TELEGRAM_BOT_TOKEN | string | Yes | Your Telegram Bot API token obtained from [@BotFather](https://t.me/BotFather) |
-| TELEGRAM_API_WEBHOOK_ROUTE_PATH | string | No | Optional route path of your webhook endpoint |
-| TELEGRAM_API_WEBHOOK_SECRET | string | No | Optional secret key to secure your webhook endpoint |
+| Variable                        | Type   | Required | Description                                                                    |
+| ------------------------------- | ------ | -------- | ------------------------------------------------------------------------------ |
+| TELEGRAM_BOT_TOKEN              | string | Yes      | Your Telegram Bot API token obtained from [@BotFather](https://t.me/BotFather) |
+| TELEGRAM_API_WEBHOOK_ROUTE_PATH | string | No       | Optional route path of your webhook endpoint                                   |
+| TELEGRAM_API_WEBHOOK_SECRET     | string | No       | Optional secret key to secure your webhook endpoint                            |
 
 ## Configuration Options
 
 The `config/grammy.ts` file allows you to customize the following options:
 
-| Option | Type | Default | Description |
-|--------|------|---------|-------------|
-| apiToken | `string` | `process.env.TELEGRAM_BOT_TOKEN` | The Telegram Bot API token |
-| skipCheckToken | `boolean` | `false` | Skip checking if the API token is valid before starting the bot by `getMe` request |
-| timeout | `object` | `undefined` | Webhook request timeout config |
-| timeout.onTimeout | '`throw`' \| '`return`' \| `Function` | '`throw`' | Defines behavior when webhook request times out |
-| timeout.timeoutMs | `number` | `10000` | Webhook request timeout in milliseconds |
-| webhook | `object` | `undefined` | Webhook request timeout config |
-| webhook.routePath | `string` | `apiToken` | Custom route path for the webhook endpoint |
-| webhook.secret | `string` | `process.env.TELEGRAM_API_WEBHOOK_SECRET` | Optional secret key for webhook security |
-| botConfig | `object` | `undefined` | Additional [bot configuration options](https://grammy.dev/ref/core/botconfig#botconfig) |
+| Option            | Type                                  | Default                                   | Description                                                                             |
+| ----------------- | ------------------------------------- | ----------------------------------------- | --------------------------------------------------------------------------------------- |
+| apiToken          | `string`                              | `process.env.TELEGRAM_BOT_TOKEN`          | The Telegram Bot API token                                                              |
+| skipCheckToken    | `boolean`                             | `false`                                   | Skip checking if the API token is valid before starting the bot by `getMe` request      |
+| timeout           | `object`                              | `undefined`                               | Webhook request timeout config                                                          |
+| timeout.onTimeout | '`throw`' \| '`return`' \| `Function` | '`throw`'                                 | Defines behavior when webhook request times out                                         |
+| timeout.timeoutMs | `number`                              | `10000`                                   | Webhook request timeout in milliseconds                                                 |
+| webhook           | `object`                              | `undefined`                               | Webhook request timeout config                                                          |
+| webhook.routePath | `string`                              | `apiToken`                                | Custom route path for the webhook endpoint                                              |
+| webhook.secret    | `string`                              | `process.env.TELEGRAM_API_WEBHOOK_SECRET` | Optional secret key for webhook security                                                |
+| botConfig         | `object`                              | `undefined`                               | Additional [bot configuration options](https://grammy.dev/ref/core/botconfig#botconfig) |
 
 Example configuration:
 
@@ -79,7 +78,7 @@ import { defineConfig } from '@mixxtor/adonisjs-grammy'
 const grammyConfig = defineConfig({
   apiToken: env.get('TELEGRAM_BOT_TOKEN'),
   skipCheckToken: false,
-  
+
   // Timeout handling
   timeout: {
     onTimeout: 'throw', // or 'return', or custom function
@@ -91,7 +90,7 @@ const grammyConfig = defineConfig({
     routePath: env.get('TELEGRAM_API_WEBHOOK_ROUTE_PATH', 'telegram-bot'),
     secret: env.get('TELEGRAM_API_WEBHOOK_SECRET'),
   }
-  
+
   // Additional bot configuration
   botConfig: {
     client: {
@@ -104,7 +103,6 @@ const grammyConfig = defineConfig({
 
 export default grammyConfig
 ```
-
 
 # License
 
