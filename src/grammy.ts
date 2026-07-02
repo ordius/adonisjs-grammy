@@ -8,7 +8,7 @@
  */
 
 import { Bot, type Context } from 'grammy'
-import { GrammyConfig } from './types/main.js'
+import { type GrammyConfig } from './types/main.ts'
 
 class Grammy<C extends Context = Context> extends Bot {
   constructor(config: GrammyConfig<C>) {

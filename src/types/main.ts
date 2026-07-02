@@ -8,7 +8,7 @@
  */
 
 import type { BotConfig, Context } from 'grammy'
-import Grammy from '../grammy.js'
+import type Grammy from '../grammy.ts'
 
 export interface GrammyService<C extends Context = Context> extends Grammy<C> {}
 

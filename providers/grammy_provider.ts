@@ -7,12 +7,12 @@
  * file that was distributed with this source code.
  */
 
-import Grammy from '../src/grammy.js'
+import type Grammy from '../src/grammy.ts'
 import type { Update } from 'grammy/types'
-import { HttpContext } from '@adonisjs/core/http'
-import { GrammyConfig } from '../src/types/main.js'
-import { ApplicationService } from '@adonisjs/core/types'
-import { WebhookReplyEnvelope } from 'grammy'
+import { type HttpContext } from '@adonisjs/core/http'
+import { type GrammyConfig } from '../src/types/main.ts'
+import { type ApplicationService } from '@adonisjs/core/types'
+import { type WebhookReplyEnvelope } from 'grammy'
 import type { Context } from 'grammy'
 
 export default class GrammyProvider<C extends Context = Context> {
